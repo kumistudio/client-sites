@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>採用情報｜M-tec（千葉県・空調設備／電気工事）</title>
+<meta name="description" content="M-tecは千葉県地域密着で空調設備・電気工事を行っています。未経験からでも技術を身につけて活躍できる仲間を募集中です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f3057;
+  --navy-deep:#0a2038;
+  --accent:#ff7a1a;
+  --accent-deep:#e35f00;
+  --bg:#f6f8fb;
+  --text:#233142;
+  --line:#e3e8ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{max-width:100%;overflow-x:hidden;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--text);background:#fff;line-height:1.8;}
+img{max-width:100%;height:auto;display:block;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+h1,h2,h3{font-family:"Noto Serif JP",serif;line-height:1.5;}
+.container{max-width:1100px;margin:0 auto;padding:0 1.2rem;}
+section{padding:4.5rem 0;}
+@media(max-width:768px){section{padding:3rem 0;}}
+
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,0.96);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);}
+.header-inner{max-width:1100px;margin:0 auto;padding:0.8rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.logo{font-family:"Noto Serif JP",serif;font-weight:700;font-size:1.3rem;color:var(--navy);white-space:nowrap;}
+.logo span{color:var(--accent);}
+.logo small{display:block;font-size:0.6rem;color:#8b95a7;font-weight:400;}
+.btn-primary{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:0.85rem 1.7rem;border-radius:6px;box-shadow:0 6px 16px rgba(255,122,26,0.35);transition:.2s;white-space:nowrap;}
+.btn-primary:hover{background:var(--accent-deep);}
+.btn-outline{display:inline-block;border:2px solid #fff;color:#fff;font-weight:700;padding:0.8rem 1.6rem;border-radius:6px;}
+.header-cta{display:none;}
+@media(min-width:769px){.header-cta{display:inline-block;font-size:0.9rem;padding:0.7rem 1.3rem;}}
+
+/* FV */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;}
+@media(max-width:768px){.hero{min-height:66vh;}}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,48,87,0.88) 0%,rgba(10,32,56,0.92) 100%);}
+.hero-content{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:3rem 1.2rem;width:100%;}
+.hero-eyebrow{color:var(--accent);font-weight:700;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.9rem;}
+.hero h1{color:#fff;font-size:clamp(1.9rem,6vw,3.2rem);margin-bottom:1.1rem;}
+.hero h1 b{color:var(--accent);}
+.hero-sub{color:#dbe4f0;font-size:clamp(0.95rem,2vw,1.1rem);margin-bottom:1.6rem;max-width:600px;}
+.job-pills{display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:1.8rem;}
+.job-pills span{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);color:#fff;font-size:0.85rem;padding:0.5rem 1rem;border-radius:999px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;}
+
+.floating-cta{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:80;padding:0.95rem 1.8rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,0.28);font-size:0.95rem;}
+@media(min-width:769px){.floating-cta{display:none;}}
+
+.section-head{text-align:center;max-width:700px;margin:0 auto 3rem;}
+.section-eyebrow{color:var(--accent);font-weight:700;font-size:0.8rem;letter-spacing:0.08em;margin-bottom:0.6rem;}
+.section-head h2{font-size:clamp(1.5rem,4vw,2.2rem);color:var(--navy);}
+.section-head p{margin-top:1rem;color:#5b6577;font-size:0.95rem;}
+
+/* 働く魅力 */
+.appeal{background:var(--bg);}
+.appeal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+@media(max-width:800px){.appeal-grid{grid-template-columns:1fr;}}
+.appeal-card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+.appeal-card img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.appeal-card .txt{padding:1.4rem 1.3rem;}
+.appeal-card h3{color:var(--navy);font-size:1.05rem;margin-bottom:0.6rem;}
+.appeal-card p{font-size:0.88rem;color:#5b6577;}
+
+/* 先輩の声 */
+.voice{background:#fff;}
+.voice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+@media(max-width:800px){.voice-grid{grid-template-columns:1fr;}}
+.voice-card{display:flex;gap:1.2rem;border:1px solid var(--line);border-radius:14px;padding:1.6rem;}
+.voice-card img{width:90px;height:90px;border-radius:50%;object-fit:cover;flex-shrink:0;}
+.voice-card h4{color:var(--navy);font-size:0.95rem;margin-bottom:0.5rem;}
+.voice-card p{font-size:0.88rem;color:#5b6577;}
+.note-sample{font-size:0.78rem;color:#a3adbd;margin-top:1.5rem;text-align:center;}
+
+/* 募集要項 */
+.requirement{background:var(--bg);}
+.req-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line);}
+.req-table th,.req-table td{padding:1rem 1.2rem;text-align:left;font-size:0.9rem;border-bottom:1px solid var(--line);}
+.req-table th{width:140px;background:var(--bg);color:var(--navy);font-weight:700;vertical-align:top;}
+@media(max-width:600px){
+  .req-table,.req-table thead,.req-table tbody,.req-table th,.req-table td,.req-table tr{display:block;width:100%;}
+  .req-table th{border-bottom:none;padding-bottom:0.3rem;}
+  .req-table td{padding-top:0.3rem;}
+}
+
+/* 最後のひと押し */
+.final-cta{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);color:#fff;text-align:center;}
+.final-cta h2{color:#fff;font-size:clamp(1.5rem,4.5vw,2.4rem);margin-bottom:1rem;}
+.final-cta p{color:#c7d3e4;margin-bottom:2rem;}
+.final-cta .hero-cta{justify-content:center;}
+
+footer{background:#0b1f36;color:#c7d3e4;padding:3rem 0 6rem;font-size:0.85rem;text-align:center;}
+@media(min-width:769px){footer{padding-bottom:3rem;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">M-<span>tec</span><small>採用サイト</small></div>
+    <a href="#apply" class="btn-primary header-cta" style="color:#fff;">応募する</a>
+  </div>
+</header>
+
+<!-- FV：採用キャッチ＋募集職種ピル＋応募CTA -->
+<section class="hero">
+  <!-- 現場スタッフの集合写真や作業風景を images/recruit-hero.jpg として保存。ない場合は下のダミーのまま -->
+  <div class="hero-bg" style="background-image:url('https://loremflickr.com/1600/1000/technician,team');"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">RECRUIT / M-tec 採用情報</p>
+    <h1>技術を身につけ、<br>暮らしを支える仕事を、<b>一緒に。</b></h1>
+    <p class="hero-sub">未経験からでも、丁寧な研修と現場経験で技術者として成長できます。地域に根ざした仕事で、確かな手応えを。</p>
+    <div class="job-pills">
+      <span>施工スタッフ</span>
+      <span>電気工事士</span>
+      <span>営業（正社員）</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#apply" class="btn-primary">応募する</a>
+      <a href="#requirement" class="btn-outline">募集要項を見る</a>
+    </div>
+  </div>
+</section>
+
+<a href="#apply" class="floating-cta">応募する</a>
+
+<!-- 働く魅力 -->
+<section class="appeal">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">APPEAL</p>
+      <h2>M-tecで働く魅力</h2>
+    </div>
+    <div class="appeal-grid">
+      <div class="appeal-card">
+        <!-- 現場での作業写真を images/appeal1.jpg として保存 -->
+        <img src="https://loremflickr.com/500/400/technician,training" alt="研修の様子">
+        <div class="txt">
+          <h3>未経験から技術を習得</h3>
+          <p>先輩スタッフが丁寧に指導。エアコン設置から電気工事まで、現場で実践的に学べます。</p>
+        </div>
+      </div>
+      <div class="appeal-card">
+        <!-- チームでの作業写真を images/appeal2.jpg として保存 -->
+        <img src="https://loremflickr.com/500/400/technician,team" alt="チームワーク">
+        <div class="txt">
+          <h3>地域密着でやりがいを実感</h3>
+          <p>千葉エリアのお客様の「快適」を直接支える仕事。感謝の言葉を直接いただける機会が多くあります。</p>
+        </div>
+      </div>
+      <div class="appeal-card">
+        <!-- オフィス・休憩スペース写真を images/appeal3.jpg として保存 -->
+        <img src="https://loremflickr.com/500/400/office,team" alt="働きやすい環境">
+        <div class="txt">
+          <h3>無理のない働き方</h3>
+          <p>強引な営業を行わない社風のとおり、社内も落ち着いた雰囲気。長く働ける環境づくりを大切にしています。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 先輩スタッフの声（サンプル） -->
+<section class="voice">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">VOICE</p>
+      <h2>先輩スタッフの声</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card">
+        <!-- スタッフ写真を images/staff1.jpg として保存 -->
+        <img src="https://loremflickr.com/200/200/technician,portrait?random=1" alt="スタッフ写真">
+        <div>
+          <h4>施工スタッフ（入社3年目）</h4>
+          <p>未経験で入社しましたが、先輩に一つずつ教えてもらいながら技術を身につけられました。今ではお客様から直接お礼を言われることが増え、やりがいを感じています。</p>
+        </div>
+      </div>
+      <div class="voice-card">
+        <!-- スタッフ写真を images/staff2.jpg として保存 -->
+        <img src="https://loremflickr.com/200/200/technician,portrait?random=2" alt="スタッフ写真">
+        <div>
+          <h4>電気工事士（入社5年目）</h4>
+          <p>資格取得の支援もあり、着実にスキルアップできる環境です。無理な営業をしない社風なので、落ち着いて仕事に向き合えます。</p>
+        </div>
+      </div>
+    </div>
+    <p class="note-sample">※上記の先輩スタッフの声はサンプルです。実際の社員の声・写真に差し替えてご利用ください。</p>
+  </div>
+</section>
+
+<!-- 募集要項 -->
+<section class="requirement" id="requirement">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">REQUIREMENT</p>
+      <h2>募集要項</h2>
+    </div>
+    <table class="req-table">
+      <tr><th>募集職種</th><td>施工スタッフ／電気工事士／営業（正社員）</td></tr>
+      <tr><th>雇用形態</th><td>正社員（内容は要確認）</td></tr>
+      <tr><th>給与</th><td>月給 要確認（経験・能力を考慮の上、決定）</td></tr>
+      <tr><th>勤務地</th><td>千葉県内 各現場・事務所（要確認）</td></tr>
+      <tr><th>勤務時間</th><td>9:00〜18:00（要確認）</td></tr>
+      <tr><th>休日・休暇</th><td>日曜・祝日／年間休日 要確認</td></tr>
+      <tr><th>待遇・福利厚生</th><td>各種社会保険完備、資格取得支援 など（内容は要確認）</td></tr>
+      <tr><th>応募資格</th><td>未経験歓迎／普通自動車免許（要確認）</td></tr>
+    </table>
+    <p class="note-sample">※募集要項の詳細はサンプルです。正式な内容に差し替えてご利用ください。</p>
+  </div>
+</section>
+
+<!-- 応募CTA -->
+<section class="final-cta" id="apply">
+  <div class="container">
+    <h2>あなたの「やってみたい」を、<br>M-tecで形にしませんか。</h2>
+    <p>未経験の方も歓迎です。まずはお気軽にご応募ください。</p>
+    <div class="hero-cta">
+      <a href="#" class="btn-primary">応募する</a>
+      <a href="tel:043XXXXXXX" class="btn-outline">電話で問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>株式会社M-tec 採用担当　TEL：043-XXX-XXXX</p>
+    <p style="margin-top:0.6rem;color:#5b6577;font-size:0.78rem;">© M-tec</p>
+  </div>
+</footer>
+
+</body>
+</html>

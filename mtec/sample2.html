@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>エアコン設置・電気工事のご相談は M-tec｜千葉県地域密着</title>
+<meta name="description" content="千葉県地域密着のM-tec。ルームエアコン設置・電気工事を豊富な実績と丁寧な検査で対応。強引な営業は一切行いません。まずはお気軽にご相談ください。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0d2b44;
+  --navy-deep:#081b2c;
+  --accent:#ff8a3d;
+  --accent-deep:#e56a1a;
+  --bg:#f5f7f9;
+  --text:#22303f;
+  --line:#e3e8ef;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{max-width:100%;overflow-x:hidden;}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--text);background:#fff;line-height:1.8;}
+img{max-width:100%;height:auto;display:block;}
+a{text-decoration:none;color:inherit;}
+ul{list-style:none;}
+h1,h2,h3{font-family:"Noto Sans JP",sans-serif;font-weight:900;line-height:1.4;}
+.container{max-width:1100px;margin:0 auto;padding:0 1.2rem;}
+section{padding:4.5rem 0;}
+@media(max-width:768px){section{padding:3rem 0;}}
+
+header{position:sticky;top:0;z-index:60;background:rgba(13,43,68,0.92);backdrop-filter:blur(4px);}
+.header-inner{max-width:1100px;margin:0 auto;padding:0.8rem 1.2rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.logo{font-weight:900;font-size:1.3rem;color:#fff;white-space:nowrap;}
+.logo span{color:var(--accent);}
+.header-right{display:flex;align-items:center;gap:1rem;}
+.header-tel{font-weight:700;color:#fff;font-size:1.05rem;white-space:nowrap;}
+.header-tel small{display:block;font-weight:400;font-size:0.68rem;color:#a9bccd;}
+.btn-primary{display:inline-block;background:var(--accent);color:#fff;font-weight:700;padding:0.85rem 1.7rem;border-radius:6px;box-shadow:0 6px 16px rgba(255,138,61,0.4);transition:.2s;white-space:nowrap;}
+.btn-primary:hover{background:var(--accent-deep);}
+.btn-outline{display:inline-block;border:2px solid #fff;color:#fff;font-weight:700;padding:0.8rem 1.6rem;border-radius:6px;}
+.header-cta{display:none;}
+@media(min-width:769px){.header-cta{display:inline-block;font-size:0.9rem;padding:0.7rem 1.3rem;}}
+
+/* FV B案：全面背景画像＋オーバーレイ＋白文字 */
+.hero{position:relative;min-height:80vh;display:flex;align-items:flex-end;}
+@media(max-width:768px){.hero{min-height:70vh;}}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,27,44,0.35) 0%,rgba(8,27,44,0.55) 55%,rgba(8,27,44,0.88) 100%);}
+.hero-content{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:3rem 1.2rem 3.5rem;width:100%;}
+.hero-eyebrow{color:var(--accent);font-weight:700;letter-spacing:0.08em;font-size:0.85rem;margin-bottom:0.9rem;}
+.hero h1{color:#fff;font-size:clamp(2rem,6.5vw,3.6rem);margin-bottom:1.1rem;text-shadow:0 4px 18px rgba(0,0,0,0.4);}
+.hero h1 b{color:var(--accent);}
+.hero-sub{color:#e7edf3;font-size:clamp(0.95rem,2vw,1.15rem);margin-bottom:1.8rem;max-width:560px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;}
+.hero-offer{color:#ffd9b0;font-size:0.8rem;margin-top:0.8rem;}
+
+.floating-cta{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:80;padding:0.95rem 1.8rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;box-shadow:0 8px 22px rgba(0,0,0,0.28);font-size:0.95rem;}
+@media(min-width:769px){.floating-cta{display:none;}}
+
+.section-head{text-align:center;max-width:700px;margin:0 auto 3rem;}
+.section-eyebrow{color:var(--accent);font-weight:700;font-size:0.8rem;letter-spacing:0.08em;margin-bottom:0.6rem;}
+.section-head h2{font-size:clamp(1.5rem,4vw,2.2rem);color:var(--navy);}
+.section-head p{margin-top:1rem;color:#5b6577;font-size:0.95rem;}
+
+.pain{background:var(--bg);}
+.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+@media(max-width:700px){.pain-grid{grid-template-columns:1fr;}}
+.pain-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.5rem;display:flex;gap:1rem;align-items:flex-start;}
+.pain-card .icon{font-size:1.6rem;flex-shrink:0;}
+.pain-card p{font-weight:700;color:var(--navy);}
+
+/* 写真ギャラリー（B案の主役） */
+.gallery{background:var(--navy);color:#fff;}
+.gallery .section-head h2{color:#fff;}
+.gallery .section-head p{color:#a9bccd;}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.8rem;}
+@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,1fr);}}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px;}
+.gallery-cap{text-align:center;font-size:0.8rem;color:#a9bccd;margin-top:1.2rem;}
+
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+@media(max-width:800px){.benefit-grid{grid-template-columns:1fr;}}
+.benefit-card{border:1px solid var(--line);border-radius:14px;padding:2rem 1.5rem;text-align:center;}
+.benefit-num{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;margin:0 auto 1rem;}
+.benefit-card h3{color:var(--navy);font-size:1.1rem;margin-bottom:0.6rem;}
+.benefit-card p{font-size:0.9rem;color:#5b6577;font-weight:400;}
+
+.strength{background:var(--bg);}
+.strength-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+@media(max-width:900px){.strength-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:520px){.strength-grid{grid-template-columns:1fr;}}
+.strength-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.6rem 1.3rem;}
+.strength-card .num{color:var(--accent);font-size:1.4rem;font-weight:900;margin-bottom:0.5rem;}
+.strength-card h3{font-size:1rem;color:var(--navy);margin-bottom:0.5rem;}
+.strength-card p{font-size:0.85rem;color:#5b6577;font-weight:400;}
+
+.service-list{display:flex;flex-direction:column;gap:1.4rem;}
+.service-item{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;border-radius:14px;overflow:hidden;}
+@media(max-width:700px){.service-item{grid-template-columns:1fr;}}
+.service-item img{width:100%;height:100%;object-fit:cover;min-height:220px;}
+.service-item:nth-child(even){direction:rtl;}
+.service-item:nth-child(even) .service-text{direction:ltr;}
+.service-text{padding:2rem;background:var(--bg);display:flex;flex-direction:column;justify-content:center;}
+.service-text h3{color:var(--navy);font-size:1.2rem;margin-bottom:0.7rem;font-weight:900;}
+.service-text p{font-size:0.92rem;color:#5b6577;font-weight:400;}
+
+.voice{background:var(--bg);}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+@media(max-width:800px){.voice-grid{grid-template-columns:1fr;}}
+.voice-card{background:#fff;border-radius:14px;padding:1.8rem 1.5rem;border:1px solid var(--line);}
+.voice-stars{color:var(--accent);margin-bottom:0.8rem;font-size:0.9rem;}
+.voice-card p.txt{font-size:0.9rem;color:#48526a;margin-bottom:1rem;font-weight:400;}
+.voice-name{font-size:0.8rem;color:#8b95a7;font-weight:700;}
+.note-sample{font-size:0.78rem;color:#a3adbd;margin-top:1.5rem;text-align:center;}
+
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+@media(max-width:800px){.price-grid{grid-template-columns:1fr;}}
+.price-card{border:2px solid var(--line);border-radius:14px;padding:2rem 1.6rem;text-align:center;}
+.price-card.main{border-color:var(--accent);position:relative;}
+.price-card.main::before{content:"人気No.1";position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:0.75rem;font-weight:700;padding:0.3rem 1rem;border-radius:999px;}
+.price-card h3{color:var(--navy);margin-bottom:0.8rem;}
+.price-card .price{font-size:1.9rem;font-weight:900;color:var(--accent-deep);margin-bottom:0.4rem;}
+.price-card .price small{font-size:0.85rem;color:#8b95a7;font-weight:400;}
+.price-card ul{margin-top:1rem;text-align:left;font-size:0.85rem;color:#5b6577;}
+.price-card ul li{padding:0.3rem 0;border-top:1px dashed var(--line);}
+.price-card ul li:first-child{border-top:none;}
+.price-note{font-size:0.8rem;color:#8b95a7;text-align:center;margin-top:1.5rem;}
+
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:0.9rem;overflow:hidden;}
+.faq-item summary{padding:1.1rem 1.3rem;font-weight:700;color:var(--navy);cursor:pointer;display:flex;gap:0.7rem;list-style:none;}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::before{content:"Q";flex-shrink:0;background:var(--navy);color:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:700;}
+.faq-item .a{padding:0 1.3rem 1.2rem 3.5rem;font-size:0.9rem;color:#5b6577;}
+
+.final-cta{position:relative;color:#fff;text-align:center;overflow:hidden;}
+.final-cta-bg{position:absolute;inset:0;background-size:cover;background-position:center;}
+.final-cta-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,43,68,0.92),rgba(8,27,44,0.92));}
+.final-cta .container{position:relative;z-index:1;}
+.final-cta h2{color:#fff;font-size:clamp(1.5rem,4.5vw,2.4rem);margin-bottom:1rem;}
+.final-cta p{color:#dbe4f0;margin-bottom:2rem;font-weight:400;}
+.final-cta .hero-cta{justify-content:center;}
+.final-offer{margin-top:1rem;font-size:0.85rem;color:#ffd9b0;font-weight:400;}
+
+footer{background:#081b2c;color:#a9bccd;padding:3rem 0 6rem;font-size:0.85rem;}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem;}
+.footer-logo{color:#fff;font-size:1.2rem;font-weight:900;margin-bottom:0.8rem;}
+.footer-inner p{line-height:1.9;}
+.copyright{text-align:center;margin-top:2.5rem;color:#48526a;font-size:0.78rem;}
+@media(min-width:769px){footer{padding-bottom:3rem;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">M-<span>tec</span></div>
+    <div class="header-right">
+      <div class="header-tel"><small>受付 9:00-18:00</small>043-XXX-XXXX</div>
+      <a href="#contact" class="btn-primary header-cta">無料で相談する</a>
+    </div>
+  </div>
+</header>
+
+<!-- FV：画面いっぱいの背景画像＋オーバーレイ（ビジュアル主役型） -->
+<section class="hero">
+  <!-- 既存HPの現場写真（エアコン設置・室外機など横長）を images/hero.jpg として保存。ない場合は下のダミーのまま。FVはLPの印象を最も左右するため、必ず映える横長写真に差し替えてください -->
+  <div class="hero-bg" style="background-image:url('https://loremflickr.com/1600/1000/airconditioner,technician');"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">千葉県地域密着・空調設備／電気工事</p>
+    <h1>暮らしと仕事の「快適」を、<br><b>現場の技術力</b>でつくる。</h1>
+    <p class="hero-sub">ルームエアコンの設置・移設から電源工事まで。豊富な経験と丁寧な検査で、安心してお任せいただけます。</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-primary">無料で相談する</a>
+      <a href="#gallery" class="btn-outline">施工の様子を見る</a>
+    </div>
+    <p class="hero-offer">※出張・お見積りは無料です（内容は要確認）</p>
+  </div>
+</section>
+
+<a href="#contact" class="floating-cta">📞 無料で相談する</a>
+
+<section class="pain">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">SYMPATHY</p>
+      <h2>こんなお悩みありませんか？</h2>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card"><span class="icon">🌀</span><p>エアコンの効きが悪い、異音がする気がする</p></div>
+      <div class="pain-card"><span class="icon">🔌</span><p>設置だけでなく電源工事も一緒に頼みたい</p></div>
+      <div class="pain-card"><span class="icon">🏢</span><p>家庭用だけでなく業務用エアコンも相談したい</p></div>
+      <div class="pain-card"><span class="icon">😣</span><p>しつこい営業を受けたくない、まず話だけ聞きたい</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 施工写真ギャラリー（ビジュアル主役型の見せ場） -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">GALLERY</p>
+      <h2>施工の様子</h2>
+      <p>現場の技術力を、写真でご覧ください。</p>
+    </div>
+    <div class="gallery-grid">
+      <!-- 既存HP・現場写真を images/gallery1.jpg〜6.jpg として保存 -->
+      <img src="https://loremflickr.com/500/500/airconditioner,installation?random=1" alt="施工写真1">
+      <img src="https://loremflickr.com/500/500/electrician,wiring?random=2" alt="施工写真2">
+      <img src="https://loremflickr.com/500/500/technician,ladder?random=3" alt="施工写真3">
+      <img src="https://loremflickr.com/500/500/airconditioner,outdoor?random=4" alt="施工写真4">
+      <img src="https://loremflickr.com/500/500/electrician,panel?random=5" alt="施工写真5">
+      <img src="https://loremflickr.com/500/500/technician,tools?random=6" alt="施工写真6">
+    </div>
+    <p class="gallery-cap">※現在はプレビュー用のイメージ写真です。実際の施工写真に差し替えると説得力が大きく高まります。</p>
+  </div>
+</section>
+
+<section class="benefit">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">SOLUTION</p>
+      <h2>そのお悩み、M-tecが解決します</h2>
+      <p>空調設備と電気工事、どちらの技術も備えているからこそできる、ワンストップの安心対応。</p>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <div class="benefit-num">01</div>
+        <h3>設置から電源工事まで一括対応</h3>
+        <p>単相電源から三相電源への変更なども含め、エアコン工事に必要な電気工事をまとめて対応します。</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-num">02</div>
+        <h3>引き渡し前の丁寧な検査</h3>
+        <p>室外機の電圧・電流・ガス圧の検査、冷暖房の温度確認まで行い、書類確認の上でお引き渡しします。</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-num">03</div>
+        <h3>強引な営業は一切なし</h3>
+        <p>お客様が快適に使える環境づくりを最優先に。無理な提案や押し売りは行わず、必要なことだけご案内します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="strength">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">WHY M-tec</p>
+      <h2>選ばれる理由</h2>
+    </div>
+    <div class="strength-grid">
+      <div class="strength-card"><div class="num">01</div><h3>地域密着の実績</h3><p>千葉エリアでの豊富な経験・実績があります。</p></div>
+      <div class="strength-card"><div class="num">02</div><h3>転倒防止・防振対策</h3><p>転倒防止金具や防振ゴムを設置し、丁寧に施工します。</p></div>
+      <div class="strength-card"><div class="num">03</div><h3>建物構造への理解</h3><p>建物の構造を熟知したうえで最適な設置方法をご提案します。</p></div>
+      <div class="strength-card"><div class="num">04</div><h3>設置後もフォロー</h3><p>設置後も安心してお使いいただける、万全のフォロー体制です。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">SERVICE</p>
+      <h2>サービス内容</h2>
+    </div>
+    <div class="service-list">
+      <div class="service-item">
+        <!-- 既存HPのエアコン設置写真を images/service1.jpg として保存 -->
+        <img src="https://loremflickr.com/700/500/airconditioner,installation" alt="ルームエアコン設置工事">
+        <div class="service-text">
+          <h3>ルームエアコン設置工事</h3>
+          <p>戸建て・マンション・店舗・オフィスなど、様々な現場でのエアコン設置に対応。転倒防止金具や防振ゴムを用いた丁寧な施工を行います。</p>
+        </div>
+      </div>
+      <div class="service-item">
+        <!-- 既存HPの電気工事写真を images/service2.jpg として保存 -->
+        <img src="https://loremflickr.com/700/500/electrician,wiring" alt="電気工事の様子">
+        <div class="service-text">
+          <h3>電気工事（電源工事）</h3>
+          <p>室外機の電源を取るための電源工事、単相電源から三相電源への変更など、電気工事全般に対応します。</p>
+        </div>
+      </div>
+      <div class="service-item">
+        <!-- 既存HPの点検写真を images/service3.jpg として保存 -->
+        <img src="https://loremflickr.com/700/500/technician,inspection" alt="点検・アフターフォロー">
+        <div class="service-text">
+          <h3>点検・アフターフォロー</h3>
+          <p>電圧・電流・ガス圧の検査、冷暖房の動作確認までしっかり実施。設置後のお困りごともご相談いただけます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voice">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">VOICE</p>
+      <h2>お客様の声</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="txt">相談から見積り、工事まで丁寧に対応していただきました。営業を無理に受ける感じもなく安心できました。</p>
+        <p class="voice-name">千葉市 K様（戸建て）</p>
+      </div>
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="txt">古いエアコンから買い替えのタイミングで電源工事も一緒に相談できて助かりました。</p>
+        <p class="voice-name">船橋市 S様（マンション）</p>
+      </div>
+      <div class="voice-card">
+        <div class="voice-stars">★★★★★</div>
+        <p class="txt">業務用エアコンの相談も快く受けてくれ、店舗の営業に支障なく工事してもらえました。</p>
+        <p class="voice-name">千葉市 M様（店舗オーナー）</p>
+      </div>
+    </div>
+    <p class="note-sample">※上記の口コミ内容はサンプルです。実際にいただいたお客様の声に差し替えてご利用ください。</p>
+  </div>
+</section>
+
+<section id="price">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">PRICE</p>
+      <h2>料金プラン（目安）</h2>
+      <p>実際の料金は建物状況・機種により変動します。まずは無料お見積りをご利用ください。</p>
+    </div>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>設置のみプラン</h3>
+        <div class="price">¥15,000〜<small>／台</small></div>
+        <ul>
+          <li>お手持ちの機器の設置</li>
+          <li>標準配管工事込み</li>
+          <li>動作確認</li>
+        </ul>
+      </div>
+      <div class="price-card main">
+        <h3>設置＋電源工事プラン</h3>
+        <div class="price">¥25,000〜<small>／台</small></div>
+        <ul>
+          <li>エアコン設置工事</li>
+          <li>電源工事（コンセント増設等）</li>
+          <li>引き渡し前検査</li>
+        </ul>
+      </div>
+      <div class="price-card">
+        <h3>業務用・法人プラン</h3>
+        <div class="price">要見積り</div>
+        <ul>
+          <li>業務用エアコン対応</li>
+          <li>三相電源への変更対応</li>
+          <li>店舗・オフィス向け提案</li>
+        </ul>
+      </div>
+    </div>
+    <p class="price-note">※上記料金は目安のサンプルです。実際の金額はお客様の内容確認のうえ、正式な料金表に差し替えてください。</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">FAQ</p>
+      <h2>よくあるご質問</h2>
+    </div>
+    <details class="faq-item"><summary>対応エリアはどこまでですか？</summary><div class="a">千葉県内を中心に対応しております。詳しい対応エリアはお問い合わせ時にご確認ください。</div></details>
+    <details class="faq-item"><summary>家庭用と業務用、どちらのエアコンにも対応できますか？</summary><div class="a">はい、家庭用・業務用のどちらにも対応可能です。まずはお気軽にご相談ください。</div></details>
+    <details class="faq-item"><summary>お見積りは無料ですか？</summary><div class="a">はい、お見積りは無料です（内容は最新の運用に合わせてご確認ください）。</div></details>
+    <details class="faq-item"><summary>急な故障でも対応してもらえますか？</summary><div class="a">状況に応じて対応可能です。まずはお電話またはフォームよりご連絡ください。</div></details>
+    <details class="faq-item"><summary>電源が単相しかないのですが、業務用エアコンを設置できますか？</summary><div class="a">単相から三相電源への変更工事も対応しておりますので、あわせてご相談ください。</div></details>
+  </div>
+</section>
+
+<section class="final-cta" id="contact">
+  <!-- 既存HPの現場写真等を images/final.jpg として保存 -->
+  <div class="final-cta-bg" style="background-image:url('https://loremflickr.com/1600/900/airconditioner,outdoor');"></div>
+  <div class="final-cta-overlay"></div>
+  <div class="container">
+    <h2>まずはお気軽に<br>ご相談ください</h2>
+    <p>強引な営業は一切ありません。お見積りは無料です。</p>
+    <div class="hero-cta">
+      <a href="#" class="btn-primary">無料で相談する</a>
+      <a href="tel:043XXXXXXX" class="btn-outline">電話で相談する</a>
+    </div>
+    <p class="final-offer">※お問い合わせフォームの送信処理はサンプルです。実際の送信先はお客様の運用に合わせて後日接続します。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-logo">M-tec</div>
+      <p>空調設備・電気工事<br>千葉県地域密着</p>
+    </div>
+    <div>
+      <p>TEL：043-XXX-XXXX<br>受付時間：9:00〜18:00<br>定休日：日曜・祝日（要確認）</p>
+    </div>
+    <div>
+      <p><a href="#service">サービス内容</a><br><a href="#price">料金プラン</a><br><a href="#contact">お問い合わせ</a></p>
+    </div>
+  </div>
+  <p class="copyright">© M-tec</p>
+</footer>
+
+</body>
+</html>
